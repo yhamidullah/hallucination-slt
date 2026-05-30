@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Data & outputs (too large for git)
+data/
+results/
+experiments/
+tmp*/
+out*/
+*.jsonl
+*.csv
+*.pkl
+*.pt
+*.bin
+*.ckpt
+
+# Logs & caches
+logs/
+*.log
+wandb/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# SLURM logs
+*.out
+*.err

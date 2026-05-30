@@ -1,0 +1,21 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+torch>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# ── CHAIR labeling (jsonl_to_fit.py, jsonl_to_csv.py) ─────────────────────────
+# German: spaCy POS tagging + Snowball stemmer
+spacy>=3.5.0
+nltk>=3.8.0
+
+# Chinese: jieba segmentation + OpenCC script normalization
+jieba>=0.42.1
+opencc-python-reimplemented>=0.1.7
+
+# ── Degradation analysis (sacrebleu_utils.py) ─────────────────────────────────
+sacrebleu>=2.3.1
+
+# ── spaCy language models (run once after pip install) ────────────────────────
+# python -m spacy download de_core_news_sm    # German  — PHOENIX-2014T
+# python -m spacy download zh_core_web_sm     # Chinese — CSL-Daily (optional; jieba fallback is used by default)
